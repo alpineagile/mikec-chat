@@ -3,55 +3,55 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f8f4">
+  <meta name="theme-color" content="#071b33">
   <meta name="description" content="Mike Clesceri helps Fortune 500 teams deliver faster through agile transformation, coaching, data, and AI-enabled workflows.">
   <title>Mike Clesceri — Agile Transformation Leader</title>
   <style>
-    :root { --ink:#0b1f3b; --muted:#53677d; --pine:#173b5d; --sage:#dcecf2; --cream:#f7fafb; --line:#d8e3e9; --accent:#0b9b77; }
+    :root { --ink:#071b33; --navy:#0b2b49; --muted:#52677b; --teal:#07896f; --mint:#56c9a8; --ice:#dcebf4; --paper:#fbfdfe; --line:#d4e1e9; --accent:#07896f; }
     * { box-sizing:border-box }
     html { scroll-behavior:smooth }
-    body { margin:0; background:var(--cream); color:var(--ink); font-family:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height:1.6; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height:1.6; }
     a { color:inherit }
     .wrap { width:min(1120px, calc(100% - 48px)); margin:auto }
     header { padding:28px 0; display:flex; align-items:center; justify-content:space-between }
     .brand { display:flex; align-items:center; gap:12px; font-weight:750; letter-spacing:-.03em; text-decoration:none; font-size:1.05rem }
     .brand-logo { width:44px; height:55px; object-fit:contain; display:block }
-    .brand-mark { color:var(--pine) }
+    .brand-mark { color:var(--navy) }
     nav { display:flex; gap:30px; align-items:center; color:var(--muted); font-size:.9rem }
     nav a { text-decoration:none }
-    nav a:hover { color:var(--pine) }
+    nav a:hover { color:var(--teal) }
     .hero { min-height:590px; display:grid; grid-template-columns:1.12fr .88fr; gap:50px; align-items:center; padding:64px 0 80px; position:relative; }
-    .eyebrow { text-transform:uppercase; letter-spacing:.15em; color:var(--pine); font-size:.75rem; font-weight:750; display:flex; gap:10px; align-items:center }
+    .eyebrow { text-transform:uppercase; letter-spacing:.15em; color:var(--navy); font-size:.75rem; font-weight:750; display:flex; gap:10px; align-items:center }
     .eyebrow:before { content:""; width:28px; height:1px; background:var(--accent) }
     h1 { font-size:clamp(3rem, 6vw, 5.35rem); letter-spacing:-.065em; line-height:1.02; max-width:690px; margin:22px 0 24px; font-weight:700 }
-    h1 span { color:var(--pine) }
-    .hero-copy { font-size:1.17rem; line-height:1.7; color:#526461; max-width:580px; margin:0 0 26px }
+    h1 span { color:var(--navy) }
+    .hero-copy { font-size:1.17rem; line-height:1.7; color:var(--muted); max-width:580px; margin:0 0 26px }
     .about-block { max-width:610px; margin:0 0 30px; padding-left:16px; border-left:1px solid var(--accent); scroll-margin-top:30px }
-    .about-block h2 { margin:0 0 8px; color:var(--pine); font-size:.73rem; letter-spacing:.15em; line-height:1.3; text-transform:uppercase }
-    .about-block p { margin:0; color:#526461; font-size:.94rem; line-height:1.7 }
-    .card-role { margin:0 0 8px!important; color:var(--pine)!important; font-size:.84rem!important; font-weight:700; line-height:1.5!important }
-    .card-result { margin-top:14px!important; padding-top:12px; border-top:1px solid #e7ece7; color:var(--muted)!important; font-size:.9rem!important; line-height:1.6!important }
+    .about-block h2 { margin:0 0 8px; color:var(--navy); font-size:.73rem; letter-spacing:.15em; line-height:1.3; text-transform:uppercase }
+    .about-block p { margin:0; color:var(--muted); font-size:.94rem; line-height:1.7 }
+    .card-role { margin:0 0 8px!important; color:var(--navy)!important; font-size:.84rem!important; font-weight:700; line-height:1.5!important }
+    .card-result { margin-top:14px!important; padding-top:12px; border-top:1px solid var(--line); color:var(--muted)!important; font-size:.9rem!important; line-height:1.6!important }
     .certifications { padding:56px 0 72px; border-top:1px solid var(--line) }
     .certifications h2 { margin-top:8px; font-size:1.65rem; letter-spacing:-.04em }
     .cert-tags { display:flex; flex-wrap:wrap; gap:10px; margin:22px 0 0; padding:0; list-style:none }
-    .cert-tags li { padding:8px 13px; border:1px solid #cfdad1; border-radius:999px; background:#fffefa; color:var(--pine); font-size:.83rem; font-weight:650 }
+    .cert-tags li { padding:8px 13px; border:1px solid #bdd8d1; border-radius:999px; background:#f0f8f6; color:var(--navy); font-size:.83rem; font-weight:650 }
     .actions { display:flex; align-items:center; flex-wrap:wrap; gap:14px }
     .button { display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:50px; padding:0 20px; border-radius:5px; text-decoration:none; font-weight:650; font-size:.91rem; transition:transform .18s, background .18s }
     .button:hover { transform:translateY(-2px) }
-    .primary { background:var(--pine); color:white }
-    .primary:hover { background:#1d453b }
-    .secondary { border:1px solid #bbc9bf; color:var(--ink); background:rgba(255,255,255,.42) }
-    .secondary:hover { background:white }
-    .text-link { color:var(--pine); font-size:.92rem; font-weight:650; text-decoration:none; margin-left:8px }
+    .primary { background:var(--navy); color:white }
+    .primary:hover { background:var(--teal) }
+    .secondary { border:1px solid #a8c7c6; color:var(--navy); background:#f1f8fa }
+    .secondary:hover { background:var(--ice) }
+    .text-link { color:var(--teal); font-size:.92rem; font-weight:650; text-decoration:none; margin-left:8px }
     .text-link span { text-decoration:underline; text-underline-offset:4px }
-    .visual { height:390px; border-radius:3px; overflow:hidden; position:relative; background:linear-gradient(155deg,#edf4f7 2%,#d9eaf0 46%,#b5d0de 100%); }
+    .visual { height:390px; border-radius:3px; overflow:hidden; position:relative; background:linear-gradient(155deg,#e8f2f7 2%,#cfe2ec 46%,#9bbdce 100%); }
     .visual:before { content:""; position:absolute; width:470px; height:470px; border:1px solid rgba(23,59,93,.15); border-radius:50%; right:-80px; top:-182px }
-    .sun { position:absolute; z-index:1; width:64px; height:64px; border-radius:50%; background:#5bc9a8; top:64px; right:78px; opacity:.74 }
+    .sun { position:absolute; z-index:1; width:64px; height:64px; border-radius:50%; background:var(--mint); top:64px; right:78px; opacity:.86 }
     .mountain { position:absolute; inset:auto 0 0; width:100%; height:80%; z-index:1 }
     .portrait-frame { position:absolute; z-index:3; width:174px; height:174px; left:50%; top:34px; transform:translateX(-50%); overflow:hidden; border:6px solid rgba(255,255,255,.94); border-radius:50%; background:white; box-shadow:0 12px 32px rgba(11,31,59,.2) }
     .portrait-frame img { display:block; width:100%; height:100%; object-fit:cover; object-position:center 32% }
     .mountain.back { height:65%; opacity:.62 }
-    .landmark { position:absolute; z-index:4; right:24px; bottom:18px; color:rgba(23,43,44,.67); text-transform:uppercase; letter-spacing:.16em; font-size:.65rem; font-weight:700 }
+    .landmark { position:absolute; z-index:4; right:24px; bottom:18px; color:var(--navy); text-transform:uppercase; letter-spacing:.16em; font-size:.65rem; font-weight:700 }
     .intro-note { display:flex; gap:14px; align-items:center; margin-top:48px; color:var(--muted); font-size:.84rem }
     .intro-note:before { content:""; width:1px; height:35px; background:var(--accent) }
     .section { padding:84px 0 96px; border-top:1px solid var(--line) }
@@ -59,24 +59,24 @@
     h2 { font-size:clamp(2rem,4vw,3rem); letter-spacing:-.055em; line-height:1.1; margin:10px 0 0 }
     .section-lede { color:var(--muted); max-width:350px; margin:0; font-size:.96rem }
     .cards { display:grid; grid-template-columns:repeat(2,1fr); gap:16px }
-    .card { min-height:230px; padding:28px 30px 26px; border:1px solid var(--line); background:#fffefa; display:flex; flex-direction:column; justify-content:space-between; transition:border-color .2s, transform .2s }
-    .card:hover { border-color:#a8bdb0; transform:translateY(-3px) }
+    .card { min-height:230px; padding:28px 30px 26px; border:1px solid var(--line); background:#fff; display:flex; flex-direction:column; justify-content:space-between; transition:border-color .2s, transform .2s }
+    .card:hover { border-color:var(--mint); transform:translateY(-3px) }
     .card-top { display:flex; justify-content:space-between; align-items:center }
-    .number { color:var(--accent); letter-spacing:.08em; font-size:.72rem; font-weight:750 }
-    .card-icon { width:34px; height:34px; border:1px solid #d5e1d7; color:var(--pine); display:grid; place-items:center; border-radius:50%; font-size:.95rem }
+    .number { color:var(--teal); letter-spacing:.08em; font-size:.72rem; font-weight:750 }
+    .card-icon { width:34px; height:34px; border:1px solid #bdd8d1; color:var(--teal); background:#f0f8f6; display:grid; place-items:center; border-radius:50%; font-size:.95rem }
     .card h3 { font-size:1.3rem; letter-spacing:-.025em; margin:20px 0 8px }
     .client { color:var(--muted); font-size:.8em; font-weight:500; letter-spacing:0 }
     .card p { margin:0; color:var(--muted); max-width:490px; font-size:.95rem; line-height:1.65 }
-    .closing { background:var(--pine); color:#f8f8f4; padding:62px 0; }
+    .closing { background:var(--ink); color:#f5fafc; padding:62px 0; border-top:5px solid var(--teal); }
     .closing-inner { display:flex; align-items:center; justify-content:space-between; gap:35px }
-    .closing .eyebrow { color:#d6e3d9 }
+    .closing .eyebrow { color:#a8dfd0 }
     .closing h2 { max-width:570px; margin-top:12px; font-size:clamp(2rem,4vw,3rem) }
-    .closing p { color:#d0dfd6; margin:12px 0 0 }
-    .closing .primary { background:#f8f8f4; color:var(--pine); white-space:nowrap }
+    .closing p { color:#c1d2df; margin:12px 0 0 }
+    .closing .primary { background:var(--mint); color:var(--ink); white-space:nowrap }
     footer { padding:24px 0; color:var(--muted); font-size:.82rem }
     .footer-inner { display:flex; justify-content:space-between; gap:15px; align-items:center }
     footer a { text-decoration:none }
-    footer a:hover { color:var(--pine) }
+    footer a:hover { color:var(--teal) }
     @media (max-width:760px) { .wrap{width:min(100% - 36px,560px)} header{padding:20px 0} nav{gap:16px} nav a:not(.nav-contact){display:none} .hero{grid-template-columns:1fr;gap:38px;padding:55px 0 65px;min-height:0} .visual{height:300px;grid-row:1} h1{font-size:clamp(3rem,13vw,4.5rem)} .intro-note{margin-top:32px} .section{padding:65px 0} .section-head{align-items:start;flex-direction:column} .cards{grid-template-columns:1fr} .card{min-height:205px;padding:24px} .closing-inner{align-items:flex-start;flex-direction:column} .footer-inner{align-items:flex-start;flex-direction:column} }
     @media (prefers-reduced-motion:reduce) { html{scroll-behavior:auto} *,*:before,*:after{transition:none!important} }
   </style>
@@ -106,8 +106,8 @@
       <div class="visual">
         <div class="sun"></div>
         <div class="portrait-frame"><img src="mike-clesceri-profile.png" alt="Portrait of Mike Clesceri"></div>
-        <svg class="mountain back" viewBox="0 0 700 420" preserveAspectRatio="none" aria-hidden="true"><path fill="#85b0c6" d="M0 420 0 265 128 112 215 215 333 44 468 225 550 126 700 285 700 420Z"/><path fill="#edf5f7" d="m333 44 56 75-43-13-32 28-26-10Z"/><path fill="#d9eaf0" d="m128 112 39 47-34-10-24 24-19-8Z"/></svg>
-        <svg class="mountain" viewBox="0 0 700 420" preserveAspectRatio="none" aria-hidden="true"><path fill="#294e70" d="M0 420 0 295 121 184 213 270 377 92 501 246 591 155 700 270 700 420Z"/><path fill="#f3f8f9" d="m377 92 60 73-47-18-37 27-32-12Z"/><path fill="#16856f" d="M0 420 0 347 147 256 252 328 368 219 460 313 568 235 700 332 700 420Z"/></svg>
+        <svg class="mountain back" viewBox="0 0 700 420" preserveAspectRatio="none" aria-hidden="true"><path fill="#82adc3" d="M0 420 0 265 128 112 215 215 333 44 468 225 550 126 700 285 700 420Z"/><path fill="#f4f9fb" d="m333 44 56 75-43-13-32 28-26-10Z"/><path fill="#dcebf4" d="m128 112 39 47-34-10-24 24-19-8Z"/></svg>
+        <svg class="mountain" viewBox="0 0 700 420" preserveAspectRatio="none" aria-hidden="true"><path fill="#0b2b49" d="M0 420 0 295 121 184 213 270 377 92 501 246 591 155 700 270 700 420Z"/><path fill="#f4f9fb" d="m377 92 60 73-47-18-37 27-32-12Z"/><path fill="#07896f" d="M0 420 0 347 147 256 252 328 368 219 460 313 568 235 700 332 700 420Z"/></svg>
         <span class="landmark">Built for the long climb · Idaho</span>
       </div>
     </section>
